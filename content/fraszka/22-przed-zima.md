@@ -5,7 +5,7 @@ description: Szklarska Poręba -  20.11-22.11
 featured_image: /images/IMG-2589.JPG
 ---
 
-![](/images/IMG-2600.JPG)
+![](/images/IMG-2595.jpg)
 
 .
 
@@ -27,7 +27,7 @@ Zostawia czoło wycieczki - z siostrą chce zostać
 
 By matchy i spacerom po kurorcie sprostać
 
-.
+.![](/images/IMG-4647.jpeg)
 
 Twardziele jadą autem w kierunku Izerów
 
@@ -69,7 +69,7 @@ Na koniec Hitster na stole, nie dostał szansy
 
 Za to rozmowy, plotki takie konwenansy
 
-.
+.![](/images/IMG-2600.JPG)
 
 Poranne rozkminy - jajecznica czy curry
 
