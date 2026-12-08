@@ -12,13 +12,13 @@ DROGI CZYTELNIKU Jeśli trafiłeś tutaj przed przeczytaniem wcześniejszych wpi
 
 .
 
-**_„Nie pragnij by wszystko toczyło się zgodnie z twymi. Zamiast tego chciej by wydarzyło się to co rzeczywiście się wydarza. Wtedy twe życie będzie przebiegać pomyślnie"_ – Epiktet.**
+**_„Nie pragnij by wszystko toczyło się zgodnie z twymi oczekiwaniami. Zamiast tego chciej by wydarzyło się to co rzeczywiście się wydarza. Wtedy twe życie będzie przebiegać pomyślnie"_ – Epiktet.**
 
 .
 
 **UMIŁOWAĆ LOS**
 
-X
+Amor fati czyli umiłowanie losu to obok carpe diem ("ciesz się życiem") moja ulubiona filozoficzna fraza. Jeśli dodadamy do tego memento mori ("pamiętaj że umrzesz") mamy kompleksowy przepis na świadome, pełen i szczęścliwe życie. W umiłowaniu tego co staje na naszej drodze przygladał się bardzo Fryderyk Nitsche. To wlaśnie dzięki niemu to pojecie weszło dużo szerzej do dzisiejszego obiegu. Zasadza się ono w akceptacji wszystkiego co nas w życiu spotka zarówno tych rzeczy które są dla nas pozytywne jak i tzw przeciwnosci losu. NIe chodzi o bierną obserwacj i akceptacje tego co życie przyeniesie ale aktywne cieszenie sie i akceptowanie zarowno sukcesow jak i niepowodzeń. Stad kolejne rozwiniecia tej mysli jak "co cię nie zabije to cię wzmocni" czy "z każdej porażki wyciągnijmy lekcje na przyszłość". Epiktet w początkowym cytacie dokłada do tego jeszce jeden wymiar - pomyślności. Co należy interpretować, że brak szczęścia i pomysloności wynika ze zbyt dużego przejmowania się sprawami od nas niezależnymi takimi jak los i przeznaczenie. 
 
 Guilherme Stecanella z Unsplash
 
