@@ -1,6 +1,6 @@
 ---
 title: WTiS_28 - AMOR FATI
-date: 2026-10-29T08:19:00
+date: 2026-11-29T09:03:00
 description: WODA TLEN I SEN
 featured_image: /images/prateek-gautam-wX1GSlEHzuc-unsplash.jpg
 draft: false
@@ -34,18 +34,16 @@ W obliczu wszechobecnego ekshibicjonizmu życia prywatnego jesteśmy atakowani o
 
 **EGOIZM POZYTYWNY**
 
-X
+![](/images/ava-sol-JZt5OucOU1o-unsplash.jpg)
 
-Javygo z Unsplash
+Ava Sol z Unsplash
 
-.
+Nie przez przypadek podczas instrukcji bezpieczeństwa przed startem samolotu pada hasło " w przypadku pojawienia się masek tlenowych w pierwszej kolejności załóż ją sobie dopiero potem załóż innym". Nie wynika to z troski o siebie ale z troski o innych. Ten przykład pokazuje jak ważne jest zadbanie o siebie, ale upewnienie się że jesteśmy w odpowiedniej formie aby zadbać o innych. To jest pozytywny egoizm, który w pierwszej kolejności pomaga nam ale tak realnie pomaga tym wszystkim, którzy naszej pomocy mogą potrzebować. Jak wiele razy mieliście kontakt z osobą, która z natury jest dobra i pozytywna ale w wyniku pogoni za troskami dnia codziennego zamiast oczekiwanej pomocy wnosi ze sobą niepokój i smutek. Zamiast cieszyć się wspólną chwilą (carpe diem), akceptować trudności jako wyzwania (amor fati) i odpuszczać pamiętając że nasze dni są policzone ( memento mori) kreuje wizje armagedonu nazywaną czasami "game over". Musimy pamiętać, że jeśli w pozytywny sposób ale jednak egoistycznie nie zadbamy o siebie to z dużym prawdopodobieństwem nie zadbamy o innych. A to już recepta na duże kłopot i zwalanie wszystkiego na nasz los. Los który warto umiłować.
 
 Jak zawsze na koniec życzenia.
 
 **.**
 
-**Życzę Ci abyś się znalazł czas na bycie lepszym bo tylko wtedy staniesz się dobry i to bez konieczności afiszowanie się z tym.**
-
-**NIE MUSISZ POKAZYWAĆ ŻE JESTEŚ DOBRY - PO PROSTU BĄDŹ !**
+**Życzę Ci abyś się swój pozytywny egoizm przekuł w umiejętne odpuszczanie, które pozwoli umiłować Ci Twój los.**
 
 **ARCOS**
