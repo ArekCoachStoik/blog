@@ -2,7 +2,7 @@
 title: WTiS_28 - AMOR FATI
 date: 2026-11-29T09:03:00
 description: WODA TLEN I SEN
-featured_image: /images/prateek-gautam-wX1GSlEHzuc-unsplash.jpg
+featured_image: /images/oxana-melis-8F722k0yfrw-unsplash.jpg
 draft: false
 ---
 
