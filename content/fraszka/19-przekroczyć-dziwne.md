@@ -11,9 +11,9 @@ featured_image: /images/IMG-9934.JPG
 
 Kiedy Juliusz z odwagą Rubikon przekroczył 
 
-A w wodach tej rzeki szaty swoje zamoczył
+A w wodach tej rzeki swoje szaty zamoczył
 
-Odwrotu nie miał i drogę otworzył na Rzym
+Odwrotu nie miał i otworzył drogę na Rzym
 
 Tak się to rozpoczął na lata Cezara prym
 
@@ -51,9 +51,9 @@ Morze bije o plaże i tak wiek za wiekiem 
 
 Dziwne czas przekroczyć - most tu zwodzony czeka
 
-Jest on dziś potrzebny, kolejki tworzy rzeka
+Jest dziś potrzebny bo kolejki tworzy rzeka
 
-Z Dziwnowa droga prosta -plażą do Dziwnówka
+Z Dziwnowa droga prosta - plażą do Dziwnówka
 
 Wiatr marsz wspomaga wnet rozwiązana sznurówka
 
@@ -73,9 +73,9 @@ Droga powrotna pod wiatr ale to nie dziwne
 
 Smaga z lewa i z prawa aż miniemy Dziwne
 
-Droga znana a pomost majaczy w oddali
+Droga znana a pomost w oddali jest znany
 
-Rubikon Dziwny został zatem, pokonany.
+Rubikon Dziwny zatem został pokonany.
 
 .
 
