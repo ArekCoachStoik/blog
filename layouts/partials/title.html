@@ -1,0 +1,4 @@
+{{- $names := dict "/" "Strona główna" "/wtis/" "Filozofia WTiS" "/about/" "Tu zacznij" "/contact/" "Arkadiusz Korba" "/sklep/" "Sklep" "/post/" "Blog" "/fraszka/" "Pod-fraszki" -}}
+{{- $t := index $names .RelPermalink | default (replaceRE "^(WTiS_|#)[0-9/]+ *-? *" "" .Title) -}}
+{{- if and .IsPage (eq $t (upper $t)) }}{{ $t = printf "%s%s" (upper (substr $t 0 1)) (lower (substr $t 1)) }}{{ end -}}
+{{- return $t -}}

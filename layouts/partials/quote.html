@@ -1,0 +1,9 @@
+{{- if and (eq .Section "post") (in .Plain "PREAMBUŁA") -}}
+  {{- $text := index (split (htmlUnescape .Plain) "PREAMBUŁA") 1 -}}
+  {{- range findRESubmatch `„([^"”]+)["”]\s*[-–]\s*([^\n.]+)` $text 1 -}}
+    {{- $words := first 5 (findRE `\S+` (index . 1)) -}}
+    {{- $author := trim (index (split (index . 2) " oraz spopularyzowany") 0) " " -}}
+    {{- if eq $author "Aureliusz" }}{{ $author = "Marek Aureliusz" }}{{ end -}}
+    {{ if eq (len $words) 5 }} <em class="stoic-quote">„{{ delimit $words " " }}......” – {{ $author }}</em>{{ end }}
+  {{- end -}}
+{{- end -}}

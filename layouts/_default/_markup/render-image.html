@@ -1,0 +1,6 @@
+{{- $graphics := dict "WTiS_arcos.png" (slice "filary-arcos" 640) "3filary.jpg" (slice "trzy-filary" 510) "glowna.JPG" (slice "wtis" 480) "WTiS_piktogram.png" (slice "piktogramy" 540) "WTIS_kolo.jpg" (slice "cykl" 520) "Qi.png" (slice "qi" 145) "ED.png" (slice "energia" 560) "matryca.png" (slice "matryca" 570) "ARCOS_logo2.png" (slice "arcos" 225) -}}
+{{- with index $graphics (path.Base .Destination) -}}
+<button class="vector" data-vector="{{ index . 0 }}" style="--size:{{ index . 1 }}px">{{ readFile (printf "static/vectors/%s.svg" (index . 0)) | safeHTML }}</button>
+{{- else -}}
+<img src="{{ .Destination }}" loading="lazy" alt="{{ if ne .PlainText "This is text if image doesn't load" }}{{ .PlainText }}{{ end }}">
+{{- end -}}

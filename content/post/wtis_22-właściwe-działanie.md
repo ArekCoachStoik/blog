@@ -12,7 +12,7 @@ DROGI CZYTELNIKU Jeśli trafiłeś tutaj przed przeczytaniem wcześniejszych wpi
 
 .
 
-„Jakie jest twe powołanie? Być dobrym człowiekiem” – Epitet
+„Jakie jest twe powołanie? Być dobrym człowiekiem” – Epiktet
 
 .
 

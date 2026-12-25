@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="pillars"><h1><a href="/wtis/">WODA - TLEN - iSEN</a></h1></div>
+<div class="triptych">
+{{ range $i, $name := slice "Woda" "Tlen" "Sen" }}
+{{ with site.GetPage (printf "/post/WTiS0%d" (add $i 1)) }}
+<a href="{{ .RelPermalink }}"><img src="{{ .Params.featured_image }}" alt=""><img class="pillar-icon" src="/vectors/{{ lower $name }}.svg" alt="{{ $name }}" width="110" height="110"><h2>{{ index (slice "BUDOWANIE" "DZIAŁANIE" "REGENERACJA") $i }}</h2></a>
+{{ end }}
+{{ end }}
+</div>
+<div class="label">W serii o stoicyzmie<a href="/post/">Wszystkie wpisy </a></div>
+{{ range first 5 (where site.RegularPages.ByDate.Reverse "Section" "post") }}{{ partial "card.html" (dict "page" . "row" true) }}{{ end }}
+<div class="block"><div class="label">Pod-fraszki<a href="/fraszka/">CZYLI FRASZKI Z PODRÓŻY </a></div>
+<div class="grid">{{ range first 3 (where site.RegularPages.ByDate.Reverse "Section" "fraszka") }}{{ partial "card.html" (dict "page" .) }}{{ end }}</div></div>
+<div class="block"><div class="label">Pierwsza wizyta<a href="/about/">Tu zacznij </a></div><a class="go" href="/wtis/">O filozofii WTiS</a></div>
+{{ end }}

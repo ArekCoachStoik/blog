@@ -1,0 +1,9 @@
+{{ $paginator := .Paginator }}
+{{ $pages := .RegularPages.ByDate.Reverse }}
+<div class="intro"><small>Archiwum　 /　{{ len $pages }} tekstów</small>
+{{ if eq .Section "fraszka" }}<h1 class="poem-heading">Pod-fraszki, <span class="poem-title">czyli fraszki z podróży</span></h1><p class="poem-note">( Stoickie rozważania z wszelakich podróży ....... poszuka może też tam byłeś :-) )</p>
+{{ else }}<h1>{{ partial "title.html" . }}</h1>{{ end }}</div>
+<div class="filters"><input type="search" aria-label="Szukaj w tekstach" placeholder="Szukaj w tekstach…"><select aria-label="Kolejność"><option value="new">Od najnowszych</option><option value="old">Od najstarszych</option><option value="az">Tytuły A–Z</option></select></div>
+<div id="results" class="grid">{{ range $pages }}{{ partial "card.html" (dict "page" .) }}{{ end }}</div>
+<p id="empty" hidden>Brak wyników</p>
+<script type="application/json" id="texts">{{ apply $pages "partial" "search.html" "." | jsonify | safeJS }}</script>

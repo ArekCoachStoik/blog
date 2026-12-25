@@ -1,0 +1,15 @@
+{{ $entry := in (slice "post" "fraszka") .Section }}
+<div class="intro"><small>
+{{ if $entry }}<a href="{{ .Parent.RelPermalink }}">{{ partial "title.html" .Parent }}</a>　/　{{ replaceRE "^(WTiS_|#)([0-9/]+).*" "$2" .Title }}　 ·　 {{ .Date | time.Format ":date_long" }} · {{ math.Max 1 (math.Round (div .WordCount 200.0)) }} min
+{{ else }}{{ index (dict "/contact/" "Kontakt" "/about/" "Pierwsza wizyta" "/wtis/" "Woda · Tlen · Sen" "/sklep/" "W przygotowaniu") .RelPermalink }}{{ end }}
+</small><h1>{{ partial "title.html" . }}</h1></div>
+{{ if $entry }}{{ with .Params.featured_image }}<img class="cover" src="{{ . }}" alt="">{{ end }}{{ end }}
+<article class="reader {{ .Section }}">{{ .Content | replaceRE "<p>\\s*\\.\\s*</p>" "<p class='space'></p>" | replaceRE "<h1[^>]*>SKLEP</h1>" "" | replaceRE "<h1[^>]*>" "<h2>" | replaceRE "</h1>" "</h2>" | safeHTML }}</article>
+<div class="bottom">
+{{ if $entry }}
+{{ with .PrevInSection }}<a href="{{ .RelPermalink }}"><small>Starszy tekst</small>{{ partial "title.html" . }}</a>{{ else }}<a href="{{ .Parent.RelPermalink }}"><small>Wszystkie teksty</small>Archiwum</a>{{ end }}
+{{ with .NextInSection }}<a href="{{ .RelPermalink }}"><small>Nowszy tekst</small>{{ partial "title.html" . }}</a>{{ else }}<a href="{{ .Parent.RelPermalink }}"><small>Wszystkie teksty</small>Archiwum</a>{{ end }}
+{{ else }}
+<a href="/">Strona główna</a>{{ if eq .RelPermalink "/about/" }}<a href="/wtis/">Idea WTiS</a>{{ else }}<a href="/post/">Blog</a>{{ end }}
+{{ end }}
+</div>

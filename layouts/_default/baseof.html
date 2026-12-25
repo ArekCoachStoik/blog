@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ partial "title.html" . }} · Woda, Tlen i Sen</title>
+<link rel="canonical" href="{{ .Permalink }}">
+{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}">{{ end }}
+{{ with .Params.featured_image }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
+<meta property="og:title" content="{{ partial "title.html" . }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<link rel="stylesheet" href="/css/magazyn.css">
+<script defer src="/magazyn.js"></script>
+</head>
+<body>
+<div id="meter"></div>
+<main id="b">
+<header>
+<a href="/"><img class="brand" src="/vectors/piktogramy-header.svg" width="324" height="107" alt="Woda, Tlen i Sen – strona główna"></a>
+<nav>
+{{ range slice "about" "wtis" "post" "fraszka" "contact" }}
+<a {{ if hasPrefix $.RelPermalink (printf "/%s/" .) }}class="active"{{ end }} href="/{{ . }}/">{{ index (dict "about" "TU ZACZNIJ" "wtis" "IDEA WTIS" "post" "BLOG" "fraszka" "POD-FRASZKI" "contact" "KONTAKT") . }}</a>
+{{ end }}
+</nav>
+</header>
+{{ block "main" . }}{{ end }}
+<footer><a href="/">Woda, Tlen i Sen · Arkadiusz Korba</a><a href="/sklep/">Sklep</a><a href="/contact/">Kontakt</a><button onclick="scrollTo(0,0)">Na górę </button></footer>
+</main>
+<dialog><button aria-label="Zamknij">✕</button><img alt=""></dialog>
+</body></html>
