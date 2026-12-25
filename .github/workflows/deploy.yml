@@ -1,48 +1,63 @@
+name: Build Hugo and deploy to GitHub Pages
+
 on:
   push:
-    branches:
-      - main
-    paths:
-      - 'archetypes/**'
-      - 'content/**'
-      - 'layouts/**'
-      - 'themes/**'
-      - 'static/**'
-      - 'hugo.yaml'
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
   schedule:
-    # Trigger the workflow every day at 4 AM (UTC)
+    # Publish posts when their scheduled date arrives.
     - cron: '0 4 * * *'
 
+permissions:
+  contents: read
+
 jobs:
-  deploy:
-    runs-on: ubuntu-22.04
-    environment: ssh
-
-    concurrency:
-      group: ${{ github.workflow }}-${{ github.ref }}
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
-          submodules: true # Fetch Hugo themes (true OR recursive)
-          fetch-depth: 0 # Fetch all history for .GitInfo and .Lastmod
+          submodules: recursive
+          fetch-depth: 0
+          persist-credentials: false
 
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
+      - uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: '0.139.3'
           extended: true
 
-      - name: Set up SSH key
+      - name: Install photo tools
         run: |
-          mkdir -p ~/.ssh
-          echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/id_rsa
-          chmod 600 ~/.ssh/id_rsa
-          echo "${{ secrets.SSH_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+          sudo apt-get update
+          sudo apt-get install -y imagemagick libheif-plugin-libde265 file rsync
 
-      - name: Deploy to server # run deploy.sh script
-        run: bash deploy.sh
-        env:
-          REMOTE_SSH_HOST: ${{ secrets.REMOTE_SSH_HOST }}
-          REMOTE_SSH_PORT: ${{ secrets.REMOTE_SSH_PORT }}
-          REMOTE_DIR: ${{ secrets.REMOTE_DIR }}
+      - name: Build and verify
+        run: |
+          bash scripts/build.sh
+          python3 scripts/check-site.py
 
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          path: public/
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - name: Deploy validated artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

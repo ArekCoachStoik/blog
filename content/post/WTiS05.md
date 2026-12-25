@@ -41,7 +41,7 @@ Można śmiało powiedzieć, że deficyty w obszarze ciągłego zdobywania wiedz
 
 Cytując Arystotelesa: „Energia umysłu jest istotą życia”, i bez niej nasze życie traci harmonię. Dlatego właśnie energia intelektualna stanowi jeden z filarów harmonijnego życia, będąc fundamentem „filozofii” **WODA, TLEN i SEN**. 
  
- ![This is text if image doesn't load](/images/Intelektual_energy.webp "nazwa")
+ ![This is text if image doesn't load](/images/Intelektual_energy.jpg "nazwa")
 *Zdjęcie: Smit Patel na Unsplash*
 
 W obszarze **ENERGII INTELEKTUALNEJ** olbrzymią rolę odgrywa również **DZIAŁANIE**, nierozerwalnie powiązane z pracą oraz różnymi formami pasji. „Bez pracy nie ma kołaczy”, ale nie ma też istotnego elementu naszej egzystencji, na który zwracali uwagę już stoicy 2500 lat temu. Człowiek bez pracy się zatraca. Oczywiście nie chodzi tylko o żmudną pracę zawodową, ale szczególnie – a może przede wszystkim – o zajęcie o charakterze twórczym. Szczęśliwi ci, którzy w swojej pracy odnajdują pasję i dzięki temu, co robią, pozostawiają twórczy ślad.
