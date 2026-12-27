@@ -110,3 +110,27 @@ header nav a{font-weight:700;white-space:nowrap;letter-spacing:.025em;padding-bl
   object-position:center;
 }
 .reader figure{margin-inline:0;text-align:center}
+@media(max-width:800px){
+  .entry .reader.fraszka .verse{
+    font-size:var(--verse-size,20px);
+    line-height:var(--verse-height,1.65);
+    text-align-last:justify;
+    white-space:nowrap;
+    letter-spacing:var(--verse-tracking,normal);
+    word-spacing:var(--verse-gap,normal);
+    overflow-wrap:normal;
+    -webkit-hyphens:none;
+    hyphens:none;
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%
+  }
+  .entry .reader.fraszka.measuring .verse{
+    width:max-content;
+    letter-spacing:normal;
+    word-spacing:normal;
+    text-align-last:start
+  }
+  .entry .reader.fraszka.measuring:not(.sized) .verse{
+    font-size:20px
+  }
+}
