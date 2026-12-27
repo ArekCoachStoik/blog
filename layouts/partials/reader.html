@@ -4,7 +4,9 @@
   <a class="poem-section" href="{{ .Parent.RelPermalink }}">POD-FRASZKI</a>
   {{ with .Params.featured_image }}<img class="cover" src="{{ . }}" alt="">{{ end }}
   <h1>{{ partial "title.html" . }}</h1>
-  {{ with .Description }}<p class="poem-location">{{ . }}</p>{{ end }}
+  {{ $trip := partial "poem-trip.html" . }}
+  {{ with $trip.location }}<p class="poem-location">{{ . }}</p>{{ end }}
+  {{ with $trip.date }}<div class="poem-trip-date">{{ . }}</div>{{ end }}
 </div>
 {{ else }}
 <div class="intro"><small>

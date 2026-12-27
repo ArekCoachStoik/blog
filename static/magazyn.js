@@ -22,29 +22,38 @@ if (menuButton) {
   menuButton.hidden = false
 }
 
+const poemGrid = document.querySelector('.poem-grid, .home-poems')
+// Mierzymy tytuł razem z miejscem, zachowując proporcję 2:1.
+function fitCaptions() {
+  const lines = [...poemGrid.querySelectorAll('.poem-caption')]
+  if (!lines.length) return
+  lines.forEach(line => line.style.removeProperty('font-size'))
+  const singleLine = !poemGrid.classList.contains('home-poems') || window.matchMedia('(min-width: 1000px)').matches
+  poemGrid.classList.toggle('fitted', singleLine)
+  if (!singleLine) return
+  const sizes = lines.map(line => {
+    const available = line.parentElement.getBoundingClientRect().width
+    const natural = line.getBoundingClientRect().width
+    return available && natural > available - 1
+      ? parseFloat(getComputedStyle(line).fontSize) * (available - 1) / natural
+      : null
+  })
+  lines.forEach((line, i) => {
+    if (sizes[i]) line.style.fontSize = sizes[i] + 'px'
+  })
+}
+if (poemGrid) {
+  window.addEventListener('resize', fitCaptions)
+  document.fonts?.ready.then(fitCaptions)
+  if (poemGrid.classList.contains('home-poems')) fitCaptions()
+}
+
 const grid = document.querySelector('#results')
 if (grid) {
   const tiles = Array.from(grid.children)
   const texts = JSON.parse(document.querySelector('#texts').textContent)
   const search = document.querySelector('input[type=search]')
   const order = document.querySelector('select')
-  // Mierzymy tytuł razem z miejscem, zachowując proporcję 2:1.
-  function fitCaptions() {
-    const lines = [...grid.querySelectorAll('.poem-caption')]
-    if (!lines.length) return
-    grid.classList.add('fitted')
-    lines.forEach(line => line.style.removeProperty('font-size'))
-    const sizes = lines.map(line => {
-      const available = line.parentElement.getBoundingClientRect().width
-      const natural = line.getBoundingClientRect().width
-      return available && natural > available - 1
-        ? parseFloat(getComputedStyle(line).fontSize) * (available - 1) / natural
-        : null
-    })
-    lines.forEach((line, i) => {
-      if (sizes[i]) line.style.fontSize = sizes[i] + 'px'
-    })
-  }
   function filter() {
     const query = search.value.toLowerCase().trim()
     const matches = tiles.filter((tile, i) =>
@@ -57,10 +66,6 @@ if (grid) {
   }
   search.oninput = order.onchange = filter
   filter()
-  if (grid.classList.contains('poem-grid')) {
-    window.addEventListener('resize', fitCaptions)
-    document.fonts?.ready.then(fitCaptions)
-  }
 }
 const first = document.querySelector('.reader.post > p:first-child')
 if (first && first.textContent.toUpperCase().includes('DROGI CZYTELNIKU')) {
