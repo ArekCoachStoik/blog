@@ -23,16 +23,10 @@ function fitPoem(poem) {
 
     // Mierzymy rzeczywisty krój pisma, bez odstępów dodanych przez justowanie.
     poem.classList.add('measuring')
-    const sizes = verses.map(p => {
-      const natural = p.getBoundingClientRect().width
-      return 20 * (width - 2) / Math.max(1, natural)
-    })
-    // Wspólny rozmiar dla większości wersów. Zmniejszamy tylko te najdłuższe.
-    const sorted = [...sizes].sort((a, b) => a - b)
-    const common = Math.min(Math.max(22, width / 21), sorted[Math.floor(verses.length * 0.15)])
-    verses.forEach((p, i) => {
-      p.style.setProperty('--verse-size', Math.min(common, sizes[i]) + 'px')
-    })
+    const longest = verses.reduce((max, p) => Math.max(max, p.getBoundingClientRect().width), 1)
+    // Jeden rozmiar dla całego utworu, wyliczony z szerokości najdłuższego wersu.
+    const common = Math.min(43, 20 * (width - 2) / longest)
+    poem.style.setProperty('--verse-size', common + 'px')
     poem.classList.add('sized')
     const gaps = verses.map(p => {
       const room = Math.max(0, width - p.getBoundingClientRect().width - 1)
