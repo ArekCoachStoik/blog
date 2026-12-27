@@ -45,7 +45,7 @@ nav a{font-size:.875rem}small,.label,.tile small{font-size:.78rem}select{appeara
 .reader .vector{display:block;width:min(100%,var(--size));padding:0;border:0;margin:32px auto;background:transparent;cursor:zoom-in;line-height:0}
 .vector svg{width:100%;height:auto;overflow:visible}
 .vector:focus-visible{outline:3px solid #1646cd;outline-offset:7px}
-.vector:hover [data-part="symbol"]{filter:drop-shadow(0 1px 2px #1646cd40)}
+.vector:hover [data-part="symbol"]{filter:drop-shadow(0 1px 2px #112c6540)}
 dialog.enlarged{width:min(96vw,1150px);background:#fff;padding:clamp(12px,3vw,34px)}
 dialog.enlarged img{height:80vh;width:100%;object-fit:contain}
 dialog.enlarged button{background:#112c65;color:white}
