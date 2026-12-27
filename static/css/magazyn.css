@@ -34,7 +34,12 @@ nav a{font-size:.875rem}small,.label,.tile small{font-size:.78rem}select{appeara
 .triptych a{text-align:center;min-width:0}.triptych h2{font-size:min(3.35vw,4rem)}
 @media(max-width:800px){
 
-.pillars{margin:26px 0}#b .pillars h1{font-size:clamp(26px,9vw,48px)}.triptych{grid-template-columns:1fr;gap:28px;margin-bottom:32px}.triptych img:first-child{aspect-ratio:2}.triptych h2{font-size:min(9vw,2.5rem)}}
+.pillars{margin:26px 0}#b .pillars h1{font-size:clamp(26px,9vw,48px)}
+  .triptych{margin:0 -3vw 32px;gap:2vw}
+  .triptych img:first-child{aspect-ratio:1}
+  .triptych h2{font-size:3.6vw}
+  .triptych a .pillar-icon{width:clamp(28px,8vw,40px);margin:12px auto 7px}
+}
 
 .block .label + .go{margin-top:24px}
 .reader .vector{display:block;width:min(100%,var(--size));padding:0;border:0;margin:32px auto;background:transparent;cursor:zoom-in;line-height:0}
@@ -46,7 +51,30 @@ dialog.enlarged img{height:80vh;width:100%;object-fit:contain}
 dialog.enlarged button{background:#112c65;color:white}
 header .brand{width:clamp(110px,13vw,140px);height:auto;max-width:100%}header>a:first-child{display:flex;align-items:center;min-height:44px;padding:7px 14px;border:2px solid var(--title);border-radius:14px;background:white;transition:background-color .15s}header>a:first-child:hover,header>a:first-child:focus-visible{background:#edf3ff}header>a:first-child:active{background:#dce7ff}header nav{color:var(--title);flex-wrap:wrap}
 header nav a{font-weight:700;white-space:nowrap;letter-spacing:.025em;padding-block:8px}
-@media(max-width:520px){header nav{justify-content:flex-start;gap:4px 20px}}
+.menu-toggle{display:none}
+@media(max-width:800px){
+  header{position:relative;flex-flow:row wrap;align-items:center;height:auto;padding:16px 0}
+  .menu-toggle:not([hidden]){
+    display:grid;place-items:center;width:54px;height:54px;padding:0;
+    border:2px solid var(--title);border-radius:14px;background:white;color:var(--title)
+  }
+  .menu-toggle svg{width:30px}
+  .menu-toggle:hover,.menu-toggle[aria-expanded="true"]{background:#edf3ff}
+  .menu-toggle:focus-visible,header nav a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .menu-toggle[aria-expanded="false"] .menu-close,
+  .menu-toggle[aria-expanded="true"] .menu-lines,
+  .menu-toggle:not([hidden])[aria-expanded="false"] + nav{display:none}
+  header nav{width:100%;flex-flow:column nowrap;gap:0;align-items:stretch}
+  .menu-toggle:not([hidden]) + nav{
+    position:absolute;z-index:4;right:0;top:calc(100% - 6px);
+    width:min(240px,100%);max-height:calc(100vh - 100px);max-height:calc(100dvh - 100px);
+    overflow-y:auto;justify-content:flex-start;padding:4px 16px;
+    background:white;border:1px solid var(--title);border-radius:14px;
+    box-shadow:0 10px 24px #112c651a
+  }
+  header nav a{display:flex;align-items:center;justify-content:flex-end;min-height:48px;font-size:.9rem}
+  header nav a + a{border-top:1px solid #112c6526}
+}
 .poem-title{display:inline-block;font-size:.55em;letter-spacing:-.035em;line-height:1.15}.poem-heading,.intro .poem-note{text-align:center;text-wrap:balance}.intro .poem-note{margin:0;max-width:none;font-style:italic}
 #b :is(h1,h2,h3,h4,h5,h6,.label,.tile,.row ){color:var(--title)}
 .triptych .pillar-icon{width:clamp(34px,3vw,44px);height:auto;margin:16px auto 9px}.stoic-quote{font:italic 1.125rem/1.45 Georgia,serif;letter-spacing:normal;color:var(--title);margin-left:.5em}

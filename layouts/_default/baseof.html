@@ -9,15 +9,21 @@
 {{ with .Params.featured_image }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
 <meta property="og:title" content="{{ partial "title.html" . }}">
 <meta property="og:url" content="{{ .Permalink }}">
-<link rel="stylesheet" href="/css/magazyn.css">
-<script defer src="/magazyn.js"></script>
+<link rel="stylesheet" href="/css/magazyn.css?v=2">
+<script defer src="/magazyn.js?v=2"></script>
 </head>
 <body>
 <div id="meter"></div>
 <main id="b">
 <header>
 <a href="/"><img class="brand" src="/vectors/piktogramy-header.svg" width="324" height="107" alt="Woda, Tlen i Sen – strona główna"></a>
-<nav>
+<button class="menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false" hidden>
+  <svg width="30" height="24" viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true">
+    <path class="menu-lines" d="M18 4H28 M10 12H28 M2 20H28"/>
+    <path class="menu-close" d="M6 3L24 21 M6 21L24 3"/>
+  </svg>
+</button>
+<nav id="site-nav" aria-label="Menu główne">
 {{ range slice "about" "wtis" "post" "fraszka" "contact" }}
 <a {{ if hasPrefix $.RelPermalink (printf "/%s/" .) }}class="active"{{ end }} href="/{{ . }}/">{{ index (dict "about" "TU ZACZNIJ" "wtis" "IDEA WTIS" "post" "BLOG" "fraszka" "POD-FRASZKI" "contact" "KONTAKT") . }}</a>
 {{ end }}

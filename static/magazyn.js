@@ -1,3 +1,27 @@
+const menuButton = document.querySelector('.menu-toggle')
+if (menuButton) {
+  const menu = document.getElementById(menuButton.getAttribute('aria-controls'))
+  const isOpen = () => menuButton.getAttribute('aria-expanded') === 'true'
+  const setOpen = open => menuButton.setAttribute('aria-expanded', String(open))
+  menuButton.addEventListener('click', () => setOpen(!isOpen()))
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && isOpen()) {
+      setOpen(false)
+      menuButton.focus()
+    }
+  })
+  function closeOutside(event) {
+    if (isOpen() && !menuButton.contains(event.target) && !menu.contains(event.target)) setOpen(false)
+  }
+  document.addEventListener('click', closeOutside)
+  document.addEventListener('focusin', closeOutside)
+  menu.addEventListener('click', () => setOpen(false))
+  window.addEventListener('pageshow', () => setOpen(false))
+  const mobile = window.matchMedia('(max-width: 800px)')
+  mobile.addEventListener?.('change', () => setOpen(false))
+  menuButton.hidden = false
+}
+
 const grid = document.querySelector('#results')
 if (grid) {
   const tiles = Array.from(grid.children)
