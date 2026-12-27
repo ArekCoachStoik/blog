@@ -6,7 +6,12 @@
 {{ if $row }}<i>{{ $n }}</i>{{ end }}
 {{ with .Params.featured_image }}<img src="{{ . }}" loading="lazy" alt="">{{ end }}
 {{ if $row }}<span>{{ else }}<small>{{ $n }}　/　{{ $minutes }} min</small>{{ end }}
-{{ partial "title.html" . }}{{ partial "quote.html" . }}
+{{ if $.poemList }}
+  {{ $place := .Params.place | default (replaceRE `\s+([-–—]\s*)?[0-9]{1,2}(\.[0-9]{1,2})?(\s*[-–—]\s*[0-9]{1,2})?\.[0-9]{2}(\.[0-9]{4})?\s*$` "" .Description) }}
+  <span class="poem-caption"><span>{{ partial "title.html" . }}</span>{{ with $place }} <span class="poem-place">{{ . }}</span>{{ end }}</span>
+{{ else }}
+  {{ partial "title.html" . }}{{ partial "quote.html" . }}
+{{ end }}
 {{ if $row }}<small>{{ .Date | time.Format ":date_long" }} · {{ $minutes }} min</small></span>{{ end }}
 </a>
 {{ end }}

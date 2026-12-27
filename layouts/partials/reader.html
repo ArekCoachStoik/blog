@@ -5,7 +5,6 @@
   {{ with .Params.featured_image }}<img class="cover" src="{{ . }}" alt="">{{ end }}
   <h1>{{ partial "title.html" . }}</h1>
   {{ with .Description }}<p class="poem-location">{{ . }}</p>{{ end }}
-  <time datetime="{{ .Date | time.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
 </div>
 {{ else }}
 <div class="intro"><small>

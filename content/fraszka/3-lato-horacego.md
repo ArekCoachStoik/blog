@@ -2,6 +2,7 @@
 title: '#4/1 - URLODZINY'
 date: 2024-10-28T10:10:00
 description: Poznań przed wylotem do Wietnam
+place: Poznań
 featured_image: /images/IMG_3216.jpeg
 ---
 ![](/images/IMG_3161.jpeg)

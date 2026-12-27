@@ -155,7 +155,12 @@ header nav a{font-weight:700;white-space:nowrap;letter-spacing:.025em;padding-bl
   line-height:1.4;
   text-wrap:balance
 }
-.poem-lead time{display:block;margin-top:6px;font-size:clamp(14px,1.15vw,18px);line-height:1.45}
 @media(max-width:800px){
   #b .poem-lead .poem-section,#b .poem-lead h1{font-size:clamp(32px,9vw,43px)}
+}
+.poem-caption{display:flex;align-items:baseline;gap:.38em;flex-wrap:wrap}
+.poem-caption .poem-place{color:inherit;font-size:.5em;letter-spacing:normal;font-weight:400}
+.poem-grid.fitted .poem-caption{width:max-content;white-space:nowrap;flex-wrap:nowrap}
+@media(min-width:741px) and (max-width:1120px){
+  .poem-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }

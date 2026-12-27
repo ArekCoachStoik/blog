@@ -9,8 +9,8 @@
 {{ with .Params.featured_image }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
 <meta property="og:title" content="{{ partial "title.html" . }}">
 <meta property="og:url" content="{{ .Permalink }}">
-<link rel="stylesheet" href="/css/magazyn.css?v=5">
-<script defer src="/magazyn.js?v=2"></script>
+<link rel="stylesheet" href="/css/magazyn.css?v=6">
+<script defer src="/magazyn.js?v=3"></script>
 {{ if and .IsPage (eq .Section "fraszka") }}<script defer src="/wersy.js?v=2"></script>{{ end }}
 </head>
 <body{{ if and .IsPage (in (slice "post" "fraszka") .Section) }} class="entry"{{ end }}>
