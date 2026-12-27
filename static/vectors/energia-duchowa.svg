@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Energia duchowa">
+  <title>Energia duchowa</title>
+  <g fill="none" stroke="#112c65" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
+    <g data-part="pole-2-0">
+      <ellipse cx="50" cy="50" rx="37" ry="16"/>
+      <ellipse cx="50" cy="50" rx="37" ry="16" transform="rotate(60 50 50)"/>
+      <ellipse cx="50" cy="50" rx="37" ry="16" transform="rotate(-60 50 50)"/>
+      <path d="M50 60C46 56 40 53 40 47C40 41 47 40 50 45C53 40 60 41 60 47C60 53 54 56 50 60Z" fill="#edf3ff"/>
+    </g>
+  </g>
+</svg>

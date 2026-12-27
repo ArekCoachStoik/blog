@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Energia fizyczna">
+  <title>Energia fizyczna</title>
+  <g fill="none" stroke="#112c65" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
+    <g data-part="pole-0-0">
+      <circle cx="50" cy="50" r="37" stroke-width="1.7"/>
+      <path d="M19 36H81V81H19Z" stroke-width="1.7"/>
+      <circle cx="50" cy="26" r="5.6" fill="white"/>
+      <path d="M19 27L42 36H58L81 27 M19 40H42L44 55M81 40H58L56 55 M44 55L32 78M56 55L68 78 M44 55H56 M47 56L47 80M53 56V80"/>
+    </g>
+  </g>
+</svg>

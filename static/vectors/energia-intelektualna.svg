@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Energia intelektualna">
+  <title>Energia intelektualna</title>
+  <g fill="none" stroke="#112c65" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
+    <g data-part="pole-1-0">
+      <path d="M31 84V70C31 63 18 58 18 40C18 23 32 14 48 14C67 14 76 25 76 42L84 54L76 56V65Q76 72 69 72H59V84"/>
+      <path d="M41 54C36 57 29 53 30 47C24 43 26 33 32 32C32 26 40 22 45 26C51 20 60 25 60 30C68 30 70 40 64 44C64 50 58 53 52 50C51 55 45 57 41 54Z" fill="#edf3ff"/>
+      <path d="M45 26Q42 33 49 34 M32 32Q39 32 38 38 M60 30Q54 31 55 37 M30 47Q32 42 37 45 M52 50Q53 42 45 42 M41 54L41 50"/>
+    </g>
+  </g>
+</svg>

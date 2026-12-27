@@ -1,4 +1,23 @@
-{{- $graphics := dict "WTiS_arcos.png" (slice "filary-arcos" 640) "3filary.jpg" (slice "trzy-filary" 510) "glowna.JPG" (slice "wtis" 480) "WTiS_piktogram.png" (slice "piktogramy" 540) "WTIS_kolo.jpg" (slice "cykl" 520) "Qi.png" (slice "qi" 145) "ED.png" (slice "energia" 560) "matryca.png" (slice "matryca" 570) "ARCOS_logo2.png" (slice "arcos" 225) -}}
+{{- $graphics := dict
+  "WTiS_arcos.png" (slice "filary-arcos" 640)
+  "3filary.jpg" (slice "trzy-filary" 510)
+  "glowna.JPG" (slice "wtis" 480)
+  "WTiS_piktogram.png" (slice "piktogramy" 540)
+  "WTIS_kolo.jpg" (slice "cykl" 520)
+  "Qi.png" (slice "qi" 145)
+  "ED.png" (slice "energia" 560)
+  "matryca.png" (slice "matryca" 570)
+  "ARCOS_logo2.png" (slice "arcos" 225)
+  "woda.jpg" (slice "woda" 150)
+  "tlen.jpg" (slice "tlen" 150)
+  "sen.jpg" (slice "sen" 150)
+  "EF2.png" (slice "energia-fizyczna" 160)
+  "wtis04_matryca_EF.jpg" (slice "matryca-fizyczna" 650)
+  "EI.png" (slice "energia-intelektualna" 160)
+  "wtis05_matryca_EI.jpg" (slice "matryca-intelektualna" 650)
+  "ED2.png" (slice "energia-duchowa" 160)
+  "wtis06_matryca_ED.jpg" (slice "matryca-duchowa" 650)
+-}}
 {{- with index $graphics (path.Base .Destination) -}}
 <button class="vector" data-vector="{{ index . 0 }}" style="--size:{{ index . 1 }}px">{{ readFile (printf "static/vectors/%s.svg" (index . 0)) | safeHTML }}</button>
 {{- else -}}
