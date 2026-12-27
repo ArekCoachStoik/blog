@@ -10,6 +10,6 @@
 {{ with .PrevInSection }}<a href="{{ .RelPermalink }}"><small>Starszy tekst</small>{{ partial "title.html" . }}</a>{{ else }}<a href="{{ .Parent.RelPermalink }}"><small>Wszystkie teksty</small>Archiwum</a>{{ end }}
 {{ with .NextInSection }}<a href="{{ .RelPermalink }}"><small>Nowszy tekst</small>{{ partial "title.html" . }}</a>{{ else }}<a href="{{ .Parent.RelPermalink }}"><small>Wszystkie teksty</small>Archiwum</a>{{ end }}
 {{ else }}
-<a href="/">Strona główna</a>{{ if eq .RelPermalink "/about/" }}<a href="/wtis/">Idea WTiS</a>{{ else }}<a href="/post/">Blog</a>{{ end }}
+<a href="/">Strona główna</a>{{ if eq .RelPermalink "/about/" }}<a href="/wtis/">„FILOZOFIA” WTiS</a>{{ else }}<a href="/post/">Blog</a>{{ end }}
 {{ end }}
 </div>

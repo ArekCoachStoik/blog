@@ -11,8 +11,27 @@
 <meta property="og:url" content="{{ .Permalink }}">
 <link rel="stylesheet" href="/css/magazyn.css?v=2">
 <script defer src="/magazyn.js?v=2"></script>
+<style>
+  .triptych img:first-child, .row img, .tile img, .cover,
+  .reader.post img, .reader.fraszka img, .entry dialog:not(.enlarged) img {
+    filter: url(#wtis-granat);
+  }
+</style>
 </head>
-<body>
+<body{{ if and .IsPage (in (slice "post" "fraszka") .Section) }} class="entry"{{ end }}>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0">
+  <defs>
+    <!-- Cienie w kolorze tekstu (#112c65), światła białe. -->
+    <filter id="wtis-granat" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0.066667 1"/>
+        <feFuncG type="table" tableValues="0.172549 1"/>
+        <feFuncB type="table" tableValues="0.396078 1"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+</svg>
 <div id="meter"></div>
 <main id="b">
 <header>
@@ -25,7 +44,7 @@
 </button>
 <nav id="site-nav" aria-label="Menu główne">
 {{ range slice "about" "wtis" "post" "fraszka" "contact" }}
-<a {{ if hasPrefix $.RelPermalink (printf "/%s/" .) }}class="active"{{ end }} href="/{{ . }}/">{{ index (dict "about" "TU ZACZNIJ" "wtis" "IDEA WTIS" "post" "BLOG" "fraszka" "POD-FRASZKI" "contact" "KONTAKT") . }}</a>
+<a {{ if hasPrefix $.RelPermalink (printf "/%s/" .) }}class="active"{{ end }} href="/{{ . }}/">{{ index (dict "about" "TU ZACZNIJ" "wtis" "„FILOZOFIA” WTiS" "post" "BLOG" "fraszka" "POD-FRASZKI" "contact" "KONTAKT") . }}</a>
 {{ end }}
 </nav>
 </header>
