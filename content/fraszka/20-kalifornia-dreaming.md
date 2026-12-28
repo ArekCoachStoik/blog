@@ -401,7 +401,7 @@ Rzut oka przed odlotem na most cały ze stali,
 
 Golden Gate jest symbolem widocznym z oddali.
 
-My przyszliśmy blisko, by na koniec podróży
+My przyszliśmy blisko, na koniec tej podróży
 
 By wspomnienia na zawsze w pamięci zanurzyć.
 
