@@ -1,6 +1,6 @@
 ---
 title: WTiS_29 - ROZMYSLANIA NAD ŚMIERCIĄ
-date: 2026-12-31T09:14:00
+date: 2026-12-30T09:14:00
 description: WODA TLEN I SEN
 featured_image: /images/aron-visuals-BXOXnQ26B7o-unsplash.jpg
 draft: false
@@ -18,9 +18,9 @@ DROGI CZYTELNIKU Jeśli trafiłeś tutaj przed przeczytaniem wcześniejszych wpi
 
 **UMIŁOWAĆ LOS**
 
-![](/images/sergej-V0WmHAVD0Tk-unsplash.jpg)
+![](/images/denis-l1RAAscy6Ys-unsplash.jpg)
 
-Sergiej z Unsplash
+Denis z Unsplash
 
 Amor fati czyli umiłowanie losu to obok carpe diem ("ciesz się życiem") moja ulubiona filozoficzna fraza. Jeśli dodadamy do tego memento mori ("pamiętaj że umrzesz") mamy kompleksowy przepis na świadome, pełne i szczęścliwe życie. W umiłowaniu tego co staje na naszej drodze przyglądał się bardzo Fryderyk Nitsche. To właśnie dzięki niemu to pojecie weszło dużo szerzej do dzisiejszego obiegu. Zasadza się ono w akceptacji wszystkiego co nas w życiu spotka zarówno tych rzeczy, które są dla nas pozytywne jak i tzw. przeciwności losu. Nie chodzi o bierną obserwację i akceptacje tego co życie przyniesie ale aktywne cieszenie sie i akceptowanie zarówno sukcesów jak i niepowodzeń. Stąd kolejne rozwinięcia tej mysli jak "co cię nie zabije to cię wzmocni" czy "z każdej porażki wyciągnijmy lekcje na przyszłość". Epiktet w początkowym cytacie dokłada do tego jeszce dodatkowo wymiar - pomyślności. Co należy interpretować, że brak szczęścia i pomyslności wynika ze zbyt dużego przejmowania się sprawami od nas niezależnymi takimi jak los i przeznaczenie. Motywacją do takiego sposobu myślenia i działania niech będzie przytoczona filozoficzna sentencja "memento mori", która przypomina nam że nasz czas jest ograniczony i wszyscy zmierzamy w jednym kierunku, szkoda czas na nieskuteczna walkę z przeznaczeniem. Stoicy w takich sytuacjach przypominają   anegdotę psa przywiazanego do wozu na długiej smyczy. Kierunek dla psa jest jasny, ma trochę swobody w podejmowaniu decyzji musi jednak finalnie podąrzać za wozem w innym wypadku wóz go sam pociągnie. Więc jak wolisz sam podążać z radością i umiłowaniem do drogi swego przeznaczenie czy być brutalnie ciągniętym w jego stronę - wybór należy do Ciebie.
 
