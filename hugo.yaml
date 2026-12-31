@@ -1,6 +1,7 @@
 baseURL: https://wodatlenisen.site/
 languageCode: pl-PL
 defaultContentLanguage: pl
+timeZone: Europe/Warsaw
 title: "DOM"
 theme: ananke
 omit_header_text: false
