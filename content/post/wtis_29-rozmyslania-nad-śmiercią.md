@@ -22,17 +22,17 @@ DROGI CZYTELNIKU Jeśli trafiłeś tutaj przed przeczytaniem wcześniejszych wpi
 
 Denis z Unsplash
 
-W okresie Bożego Narodzenia myślimy o początku, początku życia, przyjścia Zbawiciela na świat. 
+W okresie Bożego Narodzenia myślimy o początku, początku życia, przyjściu Jezusa na świat. Czas radości ale rownież refleksji gdyż wiemy jak zakończy się jego ziemski żywot. Nie wchodząc w teologiczne rozważania powinien to być czas radości. Za chwilę Nowy Rok i ponownie z jednej strony pojawia się coś nowego, życzymy sobie pomyślności i samych sukcesów , w głowach jednak pojawia się nostalgia, wspomnienia oraz zaduma nad upływającym czasem. Podobnie z tą serią wpisów oparta o książkę właśnie dobiega końca, Każdy początek zwiastuje koniec dlatego zamiast skupiać się nad tym co uniknione lepiej wkładać energię w to co tu i teraz. Nie marnować żadnego dnia wsłuchując się w słowa Marka Aureliusza. Traktować każdy dzień jak ten nasz ostatni ponieważ nikt nie jest w stanie nas zapewnić że takim nie jest. Nie traktować swojego życia jak byśmy byli w poczekalni i mamy czas do odjazdu pociągu. Nie mamy dostępu do rozkładu jazdy i możemy swoje życie przegapić w gonitwie za codziennością. Metafora poczekalni jest inspiracją z Porannika Radka Budnickiego i jego wpisu "Śmierć Iwana Ilijicza...". W tym wpisie załączone jest również autorskie zdjęcie pokazujace sciane z napisem "Wszyscy umieramy nie wszyscy żyjemy!" Jak zatem skoro wszyscy umieramy i mamy jedno życie nie żyjemy?
 
 **KAŻDY MA DWA ŻYCIA**
 
-![](/images/nadine-e-DRzYMtae-vA-unsplash.jpg)
+![](/images/brett-jordan-BOC6WMoax34-unsplash.jpg)
 
-Nadine e DRzYMtae z Unsplash
+Brett Jordan z Unsplash
 
 XXX
 
-**ZOSTAN RZEMIELŚNIKIEM**
+**ZOSTAŃ RZEMIELŚNIKIEM**
 
 ![](/images/ava-sol-JZt5OucOU1o-unsplash.jpg)
 
